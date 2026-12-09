@@ -1,6 +1,6 @@
 [tools]
 go = "1.27.4"
-goreleaser = "2.20.4"
+goreleaser = "2.20.5"
 node = "26.13.1"
 uv = "0.13.13"
 
