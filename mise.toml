@@ -1,7 +1,7 @@
 [tools]
 go = "1.27.5"
 goreleaser = "2.20.6"
-node = "26.13.1"
+node = "26.15.0"
 uv = "0.13.15"
 
 # Linters
